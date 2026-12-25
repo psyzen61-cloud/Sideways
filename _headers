@@ -1,0 +1,24 @@
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Content-Security-Policy: frame-ancestors 'self'; object-src 'none'; base-uri 'none'
+  Strict-Transport-Security: max-age=31536000
+  Referrer-Policy: strict-origin-when-cross-origin
+  Cross-Origin-Opener-Policy: same-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), serial=(), bluetooth=(), midi=(), hid=()
+/img/*
+  Cache-Control: public, max-age=31536000, immutable
+/style.css
+  Cache-Control: public, max-age=31536000, immutable
+/site.js
+  Cache-Control: public, max-age=31536000, immutable
+/font/*
+  Cache-Control: public, max-age=31536000, immutable
+/play/snd/*
+  Cache-Control: public, max-age=604800
+/play/font/*
+  Cache-Control: public, max-age=604800
+/play/tex/*
+  Cache-Control: public, max-age=604800
+/play/vendor/*
+  Cache-Control: public, max-age=604800

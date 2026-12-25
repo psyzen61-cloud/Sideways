@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sideways-drift.pages.dev/sitemap.xml
